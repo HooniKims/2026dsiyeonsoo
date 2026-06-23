@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { assetPath } from "./assetPath";
 import { cinematicVisuals, type CinematicVisual } from "./cinematicVisuals";
 import { slides } from "./slides";
 
@@ -297,7 +298,7 @@ function SlideView({ slideIndex }: { slideIndex: number }) {
       <div className="motion-waves" aria-hidden="true" />
       <header className="slide-header">
         <div className="school-identity">
-          <img src="/assets/dclogo.webp" alt="등촌중학교 로고" />
+          <img src={assetPath("/assets/dclogo.webp")} alt="등촌중학교 로고" />
           <span>{slide.eyebrow}</span>
         </div>
       </header>

@@ -1,9 +1,11 @@
+import { assetPath } from "./assetPath";
+
 export type CinematicVisual = {
   src: string;
   alt: string;
 };
 
-const asset = (index: number) => `/assets/cinematic/page-${String(index).padStart(2, "0")}.webp`;
+const asset = (index: number) => assetPath(`/assets/cinematic/page-${String(index).padStart(2, "0")}.webp`);
 
 export const cinematicVisuals: Record<string, CinematicVisual> = {
   "training-opening": {
